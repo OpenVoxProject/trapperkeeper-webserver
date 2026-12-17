@@ -43,7 +43,7 @@
                          [clj-time "0.15.2"]
                          [commons-codec "1.23.0"]
                          [commons-io "2.22.0"]
-                         [compojure "1.7.2"]
+                         [compojure "1.8.0"]
                          [javax.servlet/javax.servlet-api "4.0.1"]
                          [org.bouncycastle/bcpkix-jdk18on "1.86"]
                          [org.bouncycastle/bcpkix-fips "2.1.13"]
